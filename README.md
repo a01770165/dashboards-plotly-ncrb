@@ -1,6 +1,6 @@
 # Dashboards y Plotly — NCRB
 
-**Integrantes:** Gerardo (A01770165) y Emilio Ramírez (A01770136).
+**Integrantes:** Gerardo Mireles (A01770165) y Emilio Ramírez (A01770136).
 
 Análisis de registros de delitos en India entre 2017 y 2022.
 
